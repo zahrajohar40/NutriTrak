@@ -1,0 +1,1 @@
+"""NutriTrak: a simple terminal food intake tracker."""
